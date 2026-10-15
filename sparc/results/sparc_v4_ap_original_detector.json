@@ -1,0 +1,54 @@
+{
+  "results": {
+    "no_gate": {
+      "Car": 0.7952867179663553,
+      "Pedestrian": 1.0000000000000004,
+      "Cyclist": 0.0,
+      "mAP": 0.5984289059887852
+    },
+    "soft": {
+      "Car": 0.0,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.0,
+      "mAP": 0.0
+    },
+    "soft_cut_0.005": {
+      "Car": 0.0,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.0,
+      "mAP": 0.0
+    },
+    "soft_cut_0.01": {
+      "Car": 0.0,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.0,
+      "mAP": 0.0
+    },
+    "soft_cut_0.02": {
+      "Car": 0.0,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.0,
+      "mAP": 0.0
+    },
+    "soft_cut_0.05": {
+      "Car": 0.0,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.0,
+      "mAP": 0.0
+    },
+    "hard_0.30": {
+      "Car": 0.0,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.0,
+      "mAP": 0.0
+    }
+  },
+  "best_mode": "no_gate",
+  "best_car_ap": 0.7952867179663553,
+  "verdict": "SPARC BEATS NO-DEFENSE. Recovery exceeds clean-attack baseline.",
+  "reference": {
+    "clean_pp": 0.6233,
+    "injection_nodefense": 0.5283,
+    "psg_v1_injection": 0.083
+  }
+}
