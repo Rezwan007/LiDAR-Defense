@@ -14,36 +14,6 @@ These three scores are fused with a `k`-NN vector-attention encoder and mapped t
 
 **Key result.** On the full 3,385-frame KITTI val split under injection attack, SPARC at `τ = 0.005` exceeds the undefended baseline by **+0.0176 ± 0.0035** (mean ± std over 3 seeds, p < 0.02) while removing 27.7% of phantom returns.
 
-
-## Repository Structure
-├── code/
-│ ├── sparc.py # SPARC gate (RAY + SET + fusion)
-│ ├── bps_lib.py # PointPillars + VoxelNet + voxelizers
-│ └── attacks.py # Injection attack implementation
-├── ckpts/
-│ ├── pp_kitti_seed0.pth # Trained PointPillars (2.63M params)
-│ ├── voxelnet_seed0.pth # Trained VoxelNet (2.80M params)
-│ ├── sparc_rwr_seed0.pt # Trained SPARC gate (44K params)
-│ └── psg_v1_seed0.pth # Baseline: appearance gate
-├── results/ # All evaluation JSON files
-│ ├── multiseed_W1.json # 3-seed full validation
-│ ├── sparc_v5_full_3769.json # Main result table
-│ ├── fix_W1_full_matched_removal.json
-│ ├── fix_W2_full_baselines.json
-│ ├── fix_W3_range_only.json
-│ ├── fix_W4_adaptive.json
-│ ├── fix_W7_attacks.json
-│ ├── sparc_v7_ablation_clean.json
-│ ├── sparc_v7c_combinations.json
-│ ├── sparc_voxelnet_subset100.json
-│ ├── soft_gate_diagnostic.json
-│ └── w5_reconciliation.json
-├── figs/ # Figure source files
-├── data/ # (empty) — KITTI dataset goes here
-├── requirements.txt
-└── README.md
-
-
 ## Requirements
 
 - Python 3.10+
