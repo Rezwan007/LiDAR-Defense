@@ -4,7 +4,6 @@ Official code, checkpoints, result artifacts, and manuscript sources for:
 
 > **Signal Attribution in Multi-Channel LiDAR Spoofing Defense:
 > Temporal Dominance and a Collapse Boundary**
-> Hasan E Rezwan, Kong Weiqiang, Masahiko Watanabe, Shin Sakamoto,
 
 This repository accompanies the paper and contains every artifact needed
 to reproduce every number in the manuscript. No new experiments are
