@@ -1,0 +1,10 @@
+{
+  "mode": "none",
+  "level": 0,
+  "tau": null,
+  "iou_thr": 0.5,
+  "car_ap": 0.5136653537769125,
+  "map": 0.2309104996552415,
+  "n_frames": 2951,
+  "elapsed_seconds": null
+}

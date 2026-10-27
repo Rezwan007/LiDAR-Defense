@@ -1,0 +1,9 @@
+{
+  "attack": "C3_temporally_coherent",
+  "tau": 0.2,
+  "iou_thr": 0.7,
+  "n_frames": 2951,
+  "car_ap_no_defense": 0.18016013696874855,
+  "car_ap_full_gate": 0.18016013696874855,
+  "delta": 0.0
+}

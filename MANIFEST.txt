@@ -1,0 +1,78 @@
+==============================================================================
+SPARK -- Release Manifest
+Signal Attribution in Multi-Channel LiDAR Spoofing Defense:
+Temporal Dominance and a Collapse Boundary
+==============================================================================
+
+Version : 1.0.0
+Date    : 2026-10-27
+Files   : 56
+Total   : 34.58 MB
+
+NOTE -- these manuscript sources are absent from this archive:
+  - main.tex
+  - SPARK_cvmbib.bib
+  - highlights.tex
+  - cover_letter.tex
+  - title_page.tex
+
+==============================================================================
+FILE LISTING
+==============================================================================
+
+  .gitignore  (0.2 KB)
+  CITATION.cff  (1.0 KB)
+  LICENSE  (1.1 KB)
+  README.md  (3.3 KB)
+  ckpts/gate_multimodal_only.pt  (319.6 KB)
+  ckpts/gate_physics_only.pt  (319.4 KB)
+  ckpts/gate_supervised.pt  (319.2 KB)
+  ckpts/gate_temporal_only.pt  (319.4 KB)
+  ckpts/pipeline_state.pkl  (1229.1 KB)
+  ckpts/pp_kitti_seed0.pth  (10323.6 KB)
+  ckpts/voxelnet_seed0.pth  (10972.8 KB)
+  code/attacks.py  (10.8 KB)
+  code/bps_lib.py  (16.0 KB)
+  code/tempest.py  (15.0 KB)
+  figs/fig1_teaser.pdf  (544.0 KB)
+  figs/fig2_arch.pdf  (27.8 KB)
+  figs/fig3_sweep.pdf  (16.0 KB)
+  figs/fig4_qualitative.pdf  (793.5 KB)
+  figs/fig5_diagnostic.pdf  (21.8 KB)
+  figs/fig6_attack_level.pdf  (20.1 KB)
+  figs/graphical_abstract.pdf  (137.8 KB)
+  manuscript/graphical_abstract.tex  (5.3 KB)
+  requirements.txt  (0.1 KB)
+  results/attack_examples.json  (0.5 KB)
+  results/baseline_eval.json  (0.3 KB)
+  results/detections/R1_none_L0.pkl  (2125.0 KB)
+  results/detections/R2_full_L0.pkl  (1792.3 KB)
+  results/detections/R3_none_L1.pkl  (2145.3 KB)
+  results/detections/R4_full_L1.pkl  (1794.3 KB)
+  results/detections/R5_full_C3.pkl  (2125.0 KB)
+  results/diagnostic_all.json  (2.7 KB)
+  results/fullval_C3.json  (0.2 KB)
+  results/fullval_C3_iou50.json  (0.2 KB)
+  results/fullval_C3_iou70.json  (0.2 KB)
+  results/fullval_L0_C3_voxelnet.json  (0.3 KB)
+  results/fullval_full_L0.json  (0.2 KB)
+  results/fullval_full_L0_iou50.json  (0.2 KB)
+  results/fullval_full_L0_iou70.json  (0.2 KB)
+  results/fullval_full_L1.json  (0.2 KB)
+  results/fullval_full_L1_iou50.json  (0.2 KB)
+  results/fullval_full_L1_iou70.json  (0.2 KB)
+  results/fullval_none_L0.json  (0.2 KB)
+  results/fullval_none_L0_iou50.json  (0.2 KB)
+  results/fullval_none_L0_iou70.json  (0.2 KB)
+  results/fullval_none_L1.json  (0.2 KB)
+  results/fullval_none_L1_iou50.json  (0.2 KB)
+  results/fullval_none_L1_iou70.json  (0.2 KB)
+  results/fullval_physics_only_L0.json  (0.2 KB)
+  results/fullval_temporal_only_L0.json  (0.2 KB)
+  results/heldout_template_test.json  (0.3 KB)
+  results/precompute_stats.json  (0.2 KB)
+  results/removal_stats.json  (0.8 KB)
+  results/sweep_C3_full.json  (0.9 KB)
+  results/sweep_all_gates.json  (1.6 KB)
+  results/trained_gate_sweep.json  (1.5 KB)
+  results/training_history.json  (1.2 KB)

@@ -1,0 +1,29 @@
+{
+  "full": {
+    "tau": 0.2,
+    "n_frames": 3385,
+    "total_phantom_points": 12120246,
+    "total_gt_car_points": 6488789,
+    "phantom_removed_rate": 0.9017139586110711,
+    "genuine_kept_rate": 0.9998280110510606,
+    "mean_bg_kept_rate": 0.9999760584128323
+  },
+  "temporal_only": {
+    "tau": 0.2,
+    "n_frames": 3385,
+    "total_phantom_points": 12120246,
+    "total_gt_car_points": 6488789,
+    "phantom_removed_rate": 0.8190563953899945,
+    "genuine_kept_rate": 1.0,
+    "mean_bg_kept_rate": 1.0
+  },
+  "physics_only": {
+    "tau": 0.3,
+    "n_frames": 3385,
+    "total_phantom_points": 12120246,
+    "total_gt_car_points": 6488789,
+    "phantom_removed_rate": 0.8226399860200857,
+    "genuine_kept_rate": 0.9374587461543287,
+    "mean_bg_kept_rate": 0.9308561633347593
+  }
+}
