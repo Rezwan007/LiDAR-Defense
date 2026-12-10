@@ -1,0 +1,24 @@
+{
+  "frame": "003712",
+  "level_0": {
+    "n_phantom": 4099,
+    "residual_mean": 0.0018241849029436707,
+    "residual_std": 0.0010665262816473842
+  },
+  "level_1": {
+    "n_phantom": 4099,
+    "residual_mean": 7.4108759129387636e-09,
+    "residual_std": 6.648501749140223e-09,
+    "reduction_vs_level_0": 246149.703125
+  },
+  "level_2": {
+    "n_frames": 3,
+    "n_phantom_per_frame": 4099
+  },
+  "level_3": {
+    "n_phantom": 2510,
+    "successful_placements": 2,
+    "best_fov_fraction": 1.0,
+    "final_fov_coverage": 1.0
+  }
+}

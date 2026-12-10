@@ -1,0 +1,9 @@
+{
+  "mode": "physics_only",
+  "level": 0,
+  "tau": 0.3,
+  "car_ap": 0.4815782574240186,
+  "map": 0.21797478136686363,
+  "n_frames": 3385,
+  "elapsed_seconds": 2746.780469894409
+}

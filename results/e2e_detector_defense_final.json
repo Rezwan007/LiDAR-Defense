@@ -1,0 +1,72 @@
+{
+  "clean_tempest": {
+    "rc": 0,
+    "time_s": 96.3,
+    "car_3d_07": {
+      "easy": 68.0682,
+      "moderate": 59.127,
+      "hard": 53.2018
+    },
+    "car_bev_07": {
+      "easy": 88.3792,
+      "moderate": 78.467,
+      "hard": 74.7115
+    }
+  },
+  "L0_undefended": {
+    "rc": 0,
+    "time_s": 100.6,
+    "car_3d_07": {
+      "easy": 82.3127,
+      "moderate": 66.5654,
+      "hard": 63.8374
+    },
+    "car_bev_07": {
+      "easy": 88.5509,
+      "moderate": 83.4715,
+      "hard": 77.2661
+    }
+  },
+  "L0_carlo": {
+    "rc": 0,
+    "time_s": 98.4,
+    "car_3d_07": {
+      "easy": 82.7564,
+      "moderate": 67.0203,
+      "hard": 62.8211
+    },
+    "car_bev_07": {
+      "easy": 89.0312,
+      "moderate": 83.8249,
+      "hard": 77.3189
+    }
+  },
+  "L0_tempest": {
+    "rc": 0,
+    "time_s": 97.0,
+    "car_3d_07": {
+      "easy": 67.8226,
+      "moderate": 58.7314,
+      "hard": 52.8706
+    },
+    "car_bev_07": {
+      "easy": 88.1776,
+      "moderate": 78.2518,
+      "hard": 74.2431
+    }
+  },
+  "C3_tempest": {
+    "rc": 0,
+    "time_s": 98.6,
+    "car_3d_07": {
+      "easy": 67.876,
+      "moderate": 58.6177,
+      "hard": 52.6866
+    },
+    "car_bev_07": {
+      "easy": 88.2723,
+      "moderate": 78.236,
+      "hard": 74.2094
+    }
+  }
+}

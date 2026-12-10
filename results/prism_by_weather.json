@@ -1,0 +1,98 @@
+{
+  "by_combo": [
+    {
+      "weather": null,
+      "material": null,
+      "state": null,
+      "n_frames": 1,
+      "n_pixels": 78336,
+      "mean": 0.4340425729751587,
+      "p_gt_05": 0.3053640727124183
+    },
+    {
+      "weather": "clear",
+      "material": "asphalt",
+      "state": "damp",
+      "n_frames": 3,
+      "n_pixels": 235008,
+      "mean": 0.16567100584506989,
+      "p_gt_05": 0.004216877723311547
+    },
+    {
+      "weather": "clear",
+      "material": "asphalt",
+      "state": "dry",
+      "n_frames": 3,
+      "n_pixels": 235008,
+      "mean": 0.23087862133979797,
+      "p_gt_05": 0.036147705610021785
+    },
+    {
+      "weather": "clear",
+      "material": "asphalt",
+      "state": "slush",
+      "n_frames": 3,
+      "n_pixels": 235008,
+      "mean": 0.21635091304779053,
+      "p_gt_05": 0.031130855119825707
+    },
+    {
+      "weather": "clear",
+      "material": "belgian_block",
+      "state": "dry",
+      "n_frames": 3,
+      "n_pixels": 235008,
+      "mean": 0.17203792929649353,
+      "p_gt_05": 0.0013063385076252723
+    },
+    {
+      "weather": "clear",
+      "material": "belgian_block",
+      "state": "snow_covered",
+      "n_frames": 1,
+      "n_pixels": 78336,
+      "mean": 0.4074932932853699,
+      "p_gt_05": 0.27789266748366015
+    },
+    {
+      "weather": "clear",
+      "material": "concrete",
+      "state": "damp",
+      "n_frames": 1,
+      "n_pixels": 78336,
+      "mean": 0.40010643005371094,
+      "p_gt_05": 0.231375102124183
+    },
+    {
+      "weather": "clear",
+      "material": "gravel",
+      "state": "dry",
+      "n_frames": 1,
+      "n_pixels": 78336,
+      "mean": 0.1616244912147522,
+      "p_gt_05": 0.0010850694444444445
+    },
+    {
+      "weather": "rainy",
+      "material": "asphalt",
+      "state": "wet",
+      "n_frames": 3,
+      "n_pixels": 235008,
+      "mean": 0.12379694730043411,
+      "p_gt_05": 0.0009403935185185185
+    }
+  ],
+  "variance": {
+    "weather": 0.016772115603089333,
+    "material": 0.012747416272759438,
+    "state": 0.012935510836541653
+  },
+  "condition_fprs": {
+    "dry + clear (worst case)": 0.036147705610021785,
+    "dry + overcast": null,
+    "dry (all weather)": 0.036147705610021785,
+    "wet (all weather)": 0.0009403935185185185,
+    "damp (all weather)": 0.004216877723311547,
+    "all asphalt": 0.01810895799291939
+  }
+}

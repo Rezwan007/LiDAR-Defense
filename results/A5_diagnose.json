@@ -1,0 +1,69 @@
+{
+  "tex_on_drive": [
+    "/content/drive/MyDrive/MIRAGE-FUSION/paper/main.tex",
+    "/content/drive/MyDrive/tempest/figs/graphical_abstract.tex"
+  ],
+  "bib_on_drive": [],
+  "kitti_candidates": [
+    "/content/drive/MyDrive/MIRAGE-FUSION/datasets/KITTI_cache/testing/velodyne",
+    "/content/drive/MyDrive/MIRAGE-FUSION/datasets/KITTI_cache/training/velodyne",
+    "/content/drive/MyDrive/bps/data/kitti",
+    "/content/drive/MyDrive/bps/data/kitti/testing/velodyne",
+    "/content/drive/MyDrive/bps/data/kitti/training/velodyne"
+  ],
+  "sequence_bin_counts": {},
+  "zip_size_mb": 569.659622,
+  "zip_largest": [
+    {
+      "name": "tempest/ckpts/train_inputs.pt",
+      "mb": 880.212107
+    },
+    {
+      "name": "tempest/ckpts/voxelnet_seed0.pth",
+      "mb": 11.236181
+    },
+    {
+      "name": "tempest/ckpts/pp_kitti_seed0.pth",
+      "mb": 10.571397
+    },
+    {
+      "name": "tempest/results/detections/R3_none_L1.pkl",
+      "mb": 2.196801
+    },
+    {
+      "name": "tempest/results/cell9_ckpt/R3_none_L1.npz",
+      "mb": 2.187951
+    },
+    {
+      "name": "tempest/results/detections/R1_none_L0.pkl",
+      "mb": 2.175976
+    },
+    {
+      "name": "tempest/results/detections/R5_full_C3.pkl",
+      "mb": 2.175976
+    },
+    {
+      "name": "tempest/results/cell9_ckpt/R1_none_L0.npz",
+      "mb": 2.167126
+    },
+    {
+      "name": "tempest/results/cell9_ckpt/R5_full_C3.npz",
+      "mb": 2.167126
+    },
+    {
+      "name": "tempest/results/detections/R4_full_L1.pkl",
+      "mb": 1.837374
+    }
+  ],
+  "zip_over_100mb": [
+    "tempest/ckpts/train_inputs.pt"
+  ],
+  "manuscript_in_tempest": {
+    "main.tex": false,
+    "SPARK_cvmbib.bib": false,
+    "highlights.tex": false,
+    "cover_letter.tex": false,
+    "title_page.tex": false
+  },
+  "bib_state": "absent"
+}

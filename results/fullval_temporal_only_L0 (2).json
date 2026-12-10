@@ -1,0 +1,9 @@
+{
+  "mode": "temporal_only",
+  "level": 0,
+  "tau": 0.2,
+  "car_ap": 0.5628491601301153,
+  "map": 0.252462489778104,
+  "n_frames": 3385,
+  "elapsed_seconds": 2938.4427168369293
+}

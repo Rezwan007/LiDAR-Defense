@@ -1,0 +1,68 @@
+{
+  "No Defense": {
+    "mAP@0.5": 0.06859857443939603,
+    "class_ap@0.5": {
+      "Car": 0.14329572331818805,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.06250000000000003
+    },
+    "FP_per_frame": 5.64,
+    "FN_per_frame": 0.04,
+    "frames": 100
+  },
+  "SOR": {
+    "mAP@0.5": 0.0636950676504592,
+    "class_ap@0.5": {
+      "Car": 0.12858520295137757,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.06250000000000003
+    },
+    "FP_per_frame": 4.78,
+    "FN_per_frame": 0.02,
+    "frames": 100
+  },
+  "ROR": {
+    "mAP@0.5": 0.06264739739437396,
+    "class_ap@0.5": {
+      "Car": 0.12544219218312186,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.06250000000000003
+    },
+    "FP_per_frame": 5.57,
+    "FN_per_frame": 0.03,
+    "frames": 100
+  },
+  "DUP-Net": {
+    "mAP@0.5": 0.052585894707204095,
+    "class_ap@0.5": {
+      "Car": 0.09525768412161224,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.06250000000000003
+    },
+    "FP_per_frame": 4.28,
+    "FN_per_frame": 0.09,
+    "frames": 100
+  },
+  "PointCleanNet": {
+    "mAP@0.5": 0.06859857443939603,
+    "class_ap@0.5": {
+      "Car": 0.14329572331818805,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.06250000000000003
+    },
+    "FP_per_frame": 5.64,
+    "FN_per_frame": 0.04,
+    "frames": 100
+  },
+  "BPS": {
+    "mAP@0.5": 0.007452574525745259,
+    "class_ap@0.5": {
+      "Car": 0.022357723577235776,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.0
+    },
+    "FP_per_frame": 0.5,
+    "FN_per_frame": 1.87,
+    "frames": 100
+  }
+}

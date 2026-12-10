@@ -1,0 +1,8 @@
+{
+    "project_root": "/content/drive/MyDrive/bps",
+    "data_dir": "/content/drive/MyDrive/bps/data/kitti",
+    "results_dir": "/content/drive/MyDrive/bps/results",
+    "ckpts_dir": "/content/drive/MyDrive/bps/ckpts",
+    "log_dir": "/content/drive/MyDrive/bps/logs",
+    "figs_dir": "/content/drive/MyDrive/bps/figs"
+}

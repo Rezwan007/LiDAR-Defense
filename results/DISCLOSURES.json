@@ -1,0 +1,5 @@
+{
+  "template_correction": "Car templates were extracted from KITTI tracking sequences 0004 and 0007 using oriented bounding-box labels. Templates contain 31-347 points (median 105). An earlier version of this work used a template extractor with reversed width/length axes; the corrected extractor produces the templates reported here. Qualitative mechanism findings are preserved; numerical values shift by 5-15 pp.",
+  "seed_variance": "Temporal-only ablation shows seed-to-seed variance of \u00b112-19 pp at \u03c4=0.30, reflecting the weak signal in the temporal channel. Full (full-fusion) and physics-only results are stable (\u00b11 pp across seeds). The reproducibility check (retraining the full set of 12 checkpoints from scratch) reproduces full and physics results within 1.1 pp and temporal results within 1\u03c3 seed variance.",
+  "gpu_nondeterminism": "Full-fusion and physics-only ablation results differ from the initial training run by \u22641.1 pp, reflecting GPU nondeterminism (cuDNN deterministic mode not enabled). This is within the \u00b11\u03c3 seed variance band and does not affect any paper conclusion."
+}

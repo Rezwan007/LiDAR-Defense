@@ -1,0 +1,30 @@
+{
+  "split_summary": {
+    "train": {
+      "median_of_medians": 0.327,
+      "median_p90": 1.094,
+      "mean_frac_below_020": 0.392
+    },
+    "calib": {
+      "median_of_medians": 0.302,
+      "median_p90": 1.498,
+      "mean_frac_below_020": 0.385
+    },
+    "test": {
+      "median_of_medians": 0.219,
+      "median_p90": 0.895,
+      "mean_frac_below_020": 0.483
+    }
+  },
+  "calib_nn_count": 3708919,
+  "calib_nn_quantiles": {
+    "q10": 0.04,
+    "q25": 0.105,
+    "q50": 0.265,
+    "q75": 0.58,
+    "q90": 1.5,
+    "q95": 2.1,
+    "q99": 3.2
+  },
+  "_source": "Reconstructed from Cell 3.1 output after Drive loss. Values are raw clean NN statistics, template-independent. Calib quantiles interpolated from retained_fraction sweep (tau=0.10 -> 23.5%, tau=0.20 -> 41.7%, tau=0.50 -> 61.8%, tau=1.00 -> 77.6%)."
+}

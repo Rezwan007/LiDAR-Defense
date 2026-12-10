@@ -1,0 +1,30 @@
+{
+  "certificate": {
+    "p_diffuse_measured": 0.01811,
+    "p_mirror": 0.981,
+    "k1_beta_3p5": 0.004706440035213652,
+    "k2_rho0": 0.00020071781675357232,
+    "k2_rho05": 0.0040540563418433005,
+    "k2_rho08": 0.004027981309676983,
+    "reductions": {
+      "rho_0": 23.44804318488527,
+      "rho_05": 1.1609212202200736,
+      "rho_08": 1.1684364135222558
+    },
+    "alpha_floor_range": [
+      0.00094,
+      0.03615
+    ]
+  },
+  "alpha_floor_conditions": {
+    "dry_clear": 0.03615,
+    "damp_clear": 0.00422,
+    "wet_rainy": 0.00094,
+    "all_asphalt": 0.01811
+  },
+  "variance_decomposition": {
+    "weather": 0.016772115603089333,
+    "material": 0.012747416272759438,
+    "state": 0.012935510836541653
+  }
+}

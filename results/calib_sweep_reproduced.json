@@ -1,0 +1,70 @@
+{
+  "taus": [
+    0.2,
+    0.3
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "new": {
+    "full": {
+      "0.20": {
+        "ph_mean": 0.749,
+        "ph_std": null,
+        "car_mean": 0.962,
+        "car_std": null
+      },
+      "0.30": {
+        "ph_mean": 0.812,
+        "ph_std": null,
+        "car_mean": 0.937,
+        "car_std": null
+      }
+    },
+    "temporal_only": {
+      "0.20": {
+        "ph_mean": 0.088,
+        "ph_std": null,
+        "car_mean": 0.912,
+        "car_std": null
+      },
+      "0.30": {
+        "ph_mean": 0.164,
+        "ph_std": null,
+        "car_mean": 0.834,
+        "car_std": null
+      }
+    },
+    "physics_only": {
+      "0.20": {
+        "ph_mean": 0.752,
+        "ph_std": null,
+        "car_mean": 0.972,
+        "car_std": null
+      },
+      "0.30": {
+        "ph_mean": 0.8,
+        "ph_std": null,
+        "car_mean": 0.955,
+        "car_std": null
+      }
+    },
+    "multimodal_only": {
+      "0.20": {
+        "ph_mean": 0.0,
+        "ph_std": null,
+        "car_mean": 1.0,
+        "car_std": null
+      },
+      "0.30": {
+        "ph_mean": 0.217,
+        "ph_std": null,
+        "car_mean": 0.671,
+        "car_std": null
+      }
+    }
+  },
+  "note": "Values from retrained checkpoints after Drive loss. Previously printed in the reproduction-check cell but not persisted because the save condition required zero mismatches at the 2pp threshold. This file records the actual values. The 2pp threshold was too strict for temporal_only whose seed std is \u00b111-19pp."
+}

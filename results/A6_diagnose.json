@@ -1,0 +1,47 @@
+{
+  "title": "\\textbf{MIRAGE-FUSION and Veridicality Certificates:\\\\\nParallax-Tolerance Exploitation and Cross-Modal\nVerification Limits in Camera--LiDAR Fusion",
+  "sections": [
+    "Introduction",
+    "Background and Veridicality",
+    "Threat Model",
+    "Related Work",
+    "The Mirror-Size Lower Bound",
+    "Attack Results on Full KITTI",
+    "Detector-Level Acceptance",
+    "Single-Channel Defenses and the Impossibility",
+    "The $k$-Channel Certificate",
+    "Measured Correlation Threshold",
+    "Measured Polarimetric Channel",
+    "Candidate Second Channels",
+    "Limitations",
+    "Discussion and Conclusion",
+    "Data Availability",
+    "Summary of All Results"
+  ],
+  "signals": {
+    "title_has_liDAR": true,
+    "title_has_spoofing": false,
+    "title_has_signal_attribution": false,
+    "abstract_has_phantom": true,
+    "abstract_has_car_ap": false,
+    "abstract_has_kitti": true,
+    "section_threat_model": true,
+    "section_multi_channel_gate": false,
+    "section_ablation": false
+  },
+  "wrong_signals": {
+    "mentions_MIRAGE": true,
+    "mentions_MIRAGE_FUSION": true
+  },
+  "is_jsa_paper": false,
+  "bibs_on_drive": [],
+  "zip_included_count": 63,
+  "zip_uncompressed_mb": 45.442586,
+  "large_pt_inside_tempest": [
+    "ckpts/train_inputs.pt"
+  ],
+  "a5_kitti_counts": {},
+  "a5_zip_over_100mb": [
+    "tempest/ckpts/train_inputs.pt"
+  ]
+}

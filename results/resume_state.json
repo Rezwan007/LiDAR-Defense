@@ -1,0 +1,77 @@
+{
+  "data/kitti/data_object_velodyne.zip": {
+    "exists": false,
+    "size": 0,
+    "done": true
+  },
+  "data/kitti/data_object_label_2.zip": {
+    "exists": true,
+    "size": 5601213,
+    "done": true
+  },
+  "data/kitti/data_object_calib.zip": {
+    "exists": true,
+    "size": 26854811,
+    "done": true
+  },
+  "data/kitti/ImageSets/train_500.txt": {
+    "exists": true,
+    "size": 3499,
+    "done": true
+  },
+  "data/kitti/ImageSets/val_200.txt": {
+    "exists": true,
+    "size": 1399,
+    "done": true
+  },
+  "ckpts/pp_kitti_500.pth": {
+    "exists": false,
+    "size": 0,
+    "done": true
+  },
+  "ckpts/psg_kitti_500.pth": {
+    "exists": false,
+    "size": 0,
+    "done": false
+  },
+  "results/clean_detection.json": {
+    "exists": true,
+    "size": 206,
+    "done": true
+  },
+  "results/attack_impact.json": {
+    "exists": false,
+    "size": 0,
+    "done": false
+  },
+  "results/defense_comparison.json": {
+    "exists": false,
+    "size": 0,
+    "done": false
+  },
+  "figs/fig1_teaser.pdf": {
+    "exists": false,
+    "size": 0,
+    "done": false
+  },
+  "figs/fig4_qualitative.pdf": {
+    "exists": false,
+    "size": 0,
+    "done": false
+  },
+  "figs/fig6_sweep.pdf": {
+    "exists": false,
+    "size": 0,
+    "done": false
+  },
+  "figs/fig7_perclass.pdf": {
+    "exists": false,
+    "size": 0,
+    "done": false
+  },
+  "paper_ready.txt": {
+    "exists": false,
+    "size": 0,
+    "done": false
+  }
+}

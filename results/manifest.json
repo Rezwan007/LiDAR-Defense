@@ -1,0 +1,49 @@
+{
+  "saved_at": "2026-10-29T06:41:42.085527Z",
+  "entries": [
+    {
+      "label": "mirage_fusion/",
+      "size": 853432
+    },
+    {
+      "label": "fig_viar_multibaseline.png",
+      "size": 161353
+    },
+    {
+      "label": "fig_viar_step.png",
+      "size": 124142
+    },
+    {
+      "label": "variant_A.csv",
+      "size": 46602
+    },
+    {
+      "label": "variant_A_prime_rig.csv",
+      "size": 162515
+    },
+    {
+      "label": "variant_A_prime_sedan.csv",
+      "size": 162835
+    },
+    {
+      "label": "variant_A_prime_truck.csv",
+      "size": 161748
+    },
+    {
+      "label": "variant_C.csv",
+      "size": 10147
+    },
+    {
+      "label": "viar_A_prime_rig.csv",
+      "size": 539
+    },
+    {
+      "label": "viar_A_prime_sedan.csv",
+      "size": 571
+    },
+    {
+      "label": "viar_C.csv",
+      "size": 416
+    }
+  ]
+}

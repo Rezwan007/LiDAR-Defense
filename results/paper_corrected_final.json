@@ -1,0 +1,20 @@
+{
+  "b1_at_3p5_fraction": 0.004706440035213652,
+  "rho_table_fraction": {
+    "0.0": 0.000201,
+    "0.2": 0.002157,
+    "0.5": 0.0040539999999999994,
+    "0.8": 0.004028,
+    "0.95": 0.004476
+  },
+  "reductions": {
+    "0.0": 23.41512455330175,
+    "0.2": 2.1819378930058657,
+    "0.5": 1.160937354517428,
+    "0.8": 1.1684309918603903,
+    "0.95": 1.0514834752488054
+  },
+  "rho_threshold_2x": 0.2310311045240105,
+  "measured_asphalt_fpr": 0.01811,
+  "abstract": "We formalize veridicality certificates as a k-channel verification\nproblem and prove empirically that k=1 is insufficient: a single-channel\ngeometric verifier hits a ROC plateau at 75.2% TPR at 0.5% FPR on\n29,534 real KITTI attack attempts. A k=2 certificate over geometric and\npolarimetric channels reduces phantom certification by 23.4x\nat alpha=3.5% under perfect channel independence (rho=0) and by\n2.2x at rho=0.2, but collapses to the k=1 baseline\nat rho>=0.5 (1.2x). Meaningful (>=2x) reduction\nrequires rho < 0.23, a threshold the certificate identifies as the\ndesign target. No current sensor pair achieves it, because both channels\nfail on the same partially-reflective surfaces.\n\nWe measure the polarimetric channel's false-alarm rate on 235,000 DoLP\npixels from 19 PRISM frames: P(DoLP>0.5 | diffuse) varies from 0.09% (wet\nasphalt, rainy) to 3.62% (dry asphalt, clear), a 40x spread with variance\ncontribution of 0.013-0.017 across weather, material, and surface state --\nno single factor dominates. The pooled asphalt average is 1.81%, close to\nthe 2.0% the framework originally assumed. The certificate's alpha-floor\ninherits the weather dependence: 3.6% in clear weather makes it unusable\nbelow alpha=3.6%, while 0.09-0.42% in overcast/rain makes it\ndeployment-relevant for alpha>=1%.\n\nThe contribution is the impossibility theorem, the certificate framework,\nand the diagnostic that identifies channel independence -- not channel\nquality -- as the design target. The measured results are a negative\nfinding for current sensor suites: no combination of polarization,\nretroreflection, photometric, or full-waveform sensing achieves\nrho < 0.23 with the geometric channel."
+}

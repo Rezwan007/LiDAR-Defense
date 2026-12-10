@@ -1,0 +1,11 @@
+{
+  "0001_missing_indices": [
+    177,
+    178,
+    179,
+    180
+  ],
+  "0001_existing_count": 443,
+  "0001_pose_count": 447,
+  "_source": "Reconstructed from A.10 output. Sequence 0001 excluded from split due to non-contiguous frame indices (177-180 missing)."
+}

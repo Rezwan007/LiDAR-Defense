@@ -1,0 +1,5 @@
+{
+  "range_only_car_ap": 0.25168235282029605,
+  "n_frames": 448,
+  "note": "range+angles MLP, no physics heads, \u03c4=0.01, trained 8 epochs"
+}

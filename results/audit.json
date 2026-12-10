@@ -1,0 +1,186 @@
+{
+  "checkpoints": {
+    "gate_supervised.pt": {
+      "path": "/content/drive/MyDrive/tempest/ckpts/gate_supervised.pt",
+      "exists": true,
+      "size": 326901
+    },
+    "gate_temporal_only.pt": {
+      "path": "/content/drive/MyDrive/tempest/ckpts/gate_temporal_only.pt",
+      "exists": true,
+      "size": 327093
+    },
+    "gate_physics_only.pt": {
+      "path": "/content/drive/MyDrive/tempest/ckpts/gate_physics_only.pt",
+      "exists": true,
+      "size": 327029
+    },
+    "gate_multimodal_only.pt": {
+      "path": "/content/drive/MyDrive/tempest/ckpts/gate_multimodal_only.pt",
+      "exists": true,
+      "size": 327221
+    },
+    "pp_kitti_seed0.pth": {
+      "path": null,
+      "exists": false,
+      "size": 0
+    },
+    "voxelnet_seed0.pth": {
+      "path": null,
+      "exists": false,
+      "size": 0
+    }
+  },
+  "jsons": {
+    "fullval_none_L0.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_none_L0.json",
+      "exists": true,
+      "size": 170
+    },
+    "fullval_full_L0.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_full_L0.json",
+      "exists": true,
+      "size": 170
+    },
+    "fullval_temporal_only_L0.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_temporal_only_L0.json",
+      "exists": true,
+      "size": 178
+    },
+    "fullval_physics_only_L0.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_physics_only_L0.json",
+      "exists": true,
+      "size": 178
+    },
+    "fullval_none_L1.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_none_L1.json",
+      "exists": true,
+      "size": 157
+    },
+    "fullval_full_L1.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_full_L1.json",
+      "exists": true,
+      "size": 168
+    },
+    "fullval_C3.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_C3.json",
+      "exists": true,
+      "size": 195
+    },
+    "fullval_L0_C3_voxelnet.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_L0_C3_voxelnet.json",
+      "exists": true,
+      "size": 304
+    },
+    "diagnostic_all.json": {
+      "path": "/content/drive/MyDrive/tempest/results/diagnostic_all.json",
+      "exists": true,
+      "size": 2732
+    },
+    "removal_stats.json": {
+      "path": "/content/drive/MyDrive/tempest/results/removal_stats.json",
+      "exists": true,
+      "size": 787
+    },
+    "sweep_C3_full.json": {
+      "path": "/content/drive/MyDrive/tempest/results/sweep_C3_full.json",
+      "exists": true,
+      "size": 940
+    },
+    "sweep_all_gates.json": {
+      "path": "/content/drive/MyDrive/tempest/results/sweep_all_gates.json",
+      "exists": true,
+      "size": 1599
+    },
+    "fullval_none_L0_iou50.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_none_L0_iou50.json",
+      "exists": true,
+      "size": 175
+    },
+    "fullval_none_L0_iou70.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_none_L0_iou70.json",
+      "exists": true,
+      "size": 177
+    },
+    "fullval_full_L0_iou50.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_full_L0_iou50.json",
+      "exists": true,
+      "size": 175
+    },
+    "fullval_full_L0_iou70.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_full_L0_iou70.json",
+      "exists": true,
+      "size": 176
+    },
+    "fullval_C3_iou50.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_C3_iou50.json",
+      "exists": true,
+      "size": 212
+    },
+    "fullval_C3_iou70.json": {
+      "path": "/content/drive/MyDrive/tempest/results/fullval_C3_iou70.json",
+      "exists": true,
+      "size": 195
+    }
+  },
+  "numbers": {
+    "fullval_none_L0.json": {
+      "expected": {
+        "car_ap@0.5": 0.4279
+      },
+      "got": {
+        "car_ap@0.5": 0.4279298971692788
+      }
+    },
+    "fullval_full_L0.json": {
+      "expected": {
+        "car_ap@0.5": 0.5863
+      },
+      "got": {
+        "car_ap@0.5": 0.5862974851224726
+      }
+    },
+    "fullval_temporal_only_L0.json": {
+      "expected": {
+        "car_ap@0.5": 0.5628
+      },
+      "got": {
+        "car_ap@0.5": 0.5628491601301153
+      }
+    },
+    "fullval_physics_only_L0.json": {
+      "expected": {
+        "car_ap@0.5": 0.4816
+      },
+      "got": {
+        "car_ap@0.5": 0.4815782574240186
+      }
+    },
+    "fullval_none_L1.json": {
+      "expected": {
+        "car_ap@0.5": 0.4284
+      },
+      "got": {
+        "car_ap@0.5": 0.42838865941333976
+      }
+    },
+    "fullval_full_L1.json": {
+      "expected": {
+        "car_ap@0.5": 0.5848
+      },
+      "got": {
+        "car_ap@0.5": 0.584772450520755
+      }
+    },
+    "fullval_C3.json": {
+      "expected": {
+        "defended_car_ap@0.5": 0.4274,
+        "none_car_ap@0.5": 0.428
+      },
+      "got": {
+        "defended_car_ap@0.5": null,
+        "none_car_ap@0.5": null
+      }
+    }
+  }
+}

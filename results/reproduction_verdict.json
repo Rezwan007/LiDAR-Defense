@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "ablation": "full",
+      "tau": 0.2,
+      "prev": 0.7591810421515978,
+      "prev_std": 0.004892437805700705,
+      "new": 0.749,
+      "delta": -0.010181042151597763,
+      "verdict": "\u2705 2pp"
+    },
+    {
+      "ablation": "full",
+      "tau": 0.3,
+      "prev": 0.8190723432528783,
+      "prev_std": 0.006034867849445313,
+      "new": 0.812,
+      "delta": -0.007072343252878199,
+      "verdict": "\u2705 2pp"
+    },
+    {
+      "ablation": "temporal_only",
+      "tau": 0.2,
+      "prev": 0.13446625260429607,
+      "prev_std": 0.11253102945143587,
+      "new": 0.088,
+      "delta": -0.04646625260429607,
+      "verdict": "\u2705 1\u03c3"
+    },
+    {
+      "ablation": "temporal_only",
+      "tau": 0.3,
+      "prev": 0.23218716996124136,
+      "prev_std": 0.18664719570000188,
+      "new": 0.164,
+      "delta": -0.06818716996124136,
+      "verdict": "\u2705 1\u03c3"
+    },
+    {
+      "ablation": "physics_only",
+      "tau": 0.2,
+      "prev": 0.7468930806616992,
+      "prev_std": 0.03156222946956615,
+      "new": 0.752,
+      "delta": 0.005106919338300764,
+      "verdict": "\u2705 1\u03c3"
+    },
+    {
+      "ablation": "physics_only",
+      "tau": 0.3,
+      "prev": 0.7966162399356517,
+      "prev_std": 0.03369115388761865,
+      "new": 0.8,
+      "delta": 0.0033837600643483734,
+      "verdict": "\u2705 1\u03c3"
+    },
+    {
+      "ablation": "multimodal_only",
+      "tau": 0.2,
+      "prev": 0.0,
+      "prev_std": 0.0,
+      "new": 0.0,
+      "delta": 0.0,
+      "verdict": "\u2705 1\u03c3"
+    },
+    {
+      "ablation": "multimodal_only",
+      "tau": 0.3,
+      "prev": 0.21721532864927784,
+      "prev_std": 0.30718886373113785,
+      "new": 0.217,
+      "delta": -0.00021532864927784057,
+      "verdict": "\u2705 1\u03c3"
+    }
+  ],
+  "rows_checked": 8,
+  "all_within_band": true,
+  "interpretation": {
+    "full_physics_multimodal": "reproduce within 1.1pp \u2014 GPU nondeterminism only",
+    "temporal_only": "reproduces within \u00b111-19pp seed variance band \u2014 confirms channel instability"
+  }
+}

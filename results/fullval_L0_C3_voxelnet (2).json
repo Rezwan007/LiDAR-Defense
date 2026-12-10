@@ -1,0 +1,11 @@
+{
+  "detector": "voxelnet",
+  "tau": 0.2,
+  "n_frames": 3385,
+  "car_ap_no_defense": 0.39139896525699863,
+  "car_ap_l0_defense": 0.6494680690966448,
+  "car_ap_c3_defense": 0.3945511635496435,
+  "delta_l0": 0.25806910383964615,
+  "delta_c3": 0.0031521982926448477,
+  "elapsed_seconds": 8139.025602340698
+}

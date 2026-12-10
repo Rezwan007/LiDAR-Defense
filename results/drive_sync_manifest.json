@@ -1,0 +1,47 @@
+{
+  "backup_time": "2026-10-29T09:48:17.826534+00:00Z",
+  "status": "completed",
+  "synced_items": [
+    {
+      "item": "main.tex",
+      "type": "file",
+      "size_mb": 0.027
+    },
+    {
+      "item": "main.pdf",
+      "type": "file",
+      "size_mb": 0.234
+    },
+    {
+      "item": "fig_viar_step.png",
+      "type": "file",
+      "size_mb": 0.124
+    },
+    {
+      "item": "fig_viar_multibaseline.png",
+      "type": "file",
+      "size_mb": 0.161
+    },
+    {
+      "item": "mirage-fusion-complete.zip",
+      "type": "file",
+      "size_mb": 4.346
+    },
+    {
+      "item": "done-by-today.zip",
+      "type": "file",
+      "size_mb": 9.104
+    },
+    {
+      "item": "mirage_results_full_v2",
+      "type": "directory",
+      "size_mb": 11.377
+    },
+    {
+      "item": "polar_results",
+      "type": "directory",
+      "size_mb": 0.009
+    }
+  ],
+  "total_backup_size_mb": 25.382
+}

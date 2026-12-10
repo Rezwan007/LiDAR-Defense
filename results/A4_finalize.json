@@ -1,0 +1,36 @@
+{
+  "zip_path": "/content/SPARK-release.zip",
+  "zip_mb": 569.659622,
+  "zip_entries": 68,
+  "required_present": {
+    "main.tex": false,
+    "SPARK_cvmbib.bib": false,
+    "highlights.tex": false,
+    "cover_letter.tex": false,
+    "title_page.tex": false,
+    "figs/graphical_abstract.tex": true,
+    "ckpts/pp_kitti_seed0.pth": true,
+    "ckpts/voxelnet_seed0.pth": true
+  },
+  "bib_placeholder": false,
+  "kitti_data": {
+    "velodyne": {
+      "0017": 0,
+      "0018": 0,
+      "0019": 0,
+      "0020": 0
+    },
+    "poses": {
+      "0017": false,
+      "0018": false,
+      "0019": false,
+      "0020": false
+    },
+    "calib": {
+      "0017": false,
+      "0018": false,
+      "0019": false,
+      "0020": false
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "injection": {
+    "mAP@0.5": 0.2204681440488682,
+    "class_ap@0.5": {
+      "Car": 0.4713411981809316,
+      "Pedestrian": 0.12756323396567304,
+      "Cyclist": 0.06250000000000003
+    },
+    "FP_per_frame": 7.11,
+    "FN_per_frame": 0.02,
+    "frames": 100
+  },
+  "physical": {
+    "mAP@0.5": 0.24446750647143137,
+    "class_ap@0.5": {
+      "Car": 0.4320315645282745,
+      "Pedestrian": 0.1763709548860195,
+      "Cyclist": 0.12500000000000006
+    },
+    "FP_per_frame": 7.84,
+    "FN_per_frame": 0.01,
+    "frames": 100
+  },
+  "shape": {
+    "mAP@0.5": 0.07656527215209162,
+    "class_ap@0.5": {
+      "Car": 0.16719581645627485,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.06250000000000003
+    },
+    "FP_per_frame": 6.91,
+    "FN_per_frame": 0.03,
+    "frames": 100
+  },
+  "deletion": {
+    "mAP@0.5": 0.1745632543786979,
+    "class_ap@0.5": {
+      "Car": 0.48239196126918615,
+      "Pedestrian": 0.04129780186690756,
+      "Cyclist": 0.0
+    },
+    "FP_per_frame": 7.13,
+    "FN_per_frame": 0.04,
+    "frames": 100
+  },
+  "hybrid": {
+    "mAP@0.5": 0.06859857443939603,
+    "class_ap@0.5": {
+      "Car": 0.14329572331818805,
+      "Pedestrian": 0.0,
+      "Cyclist": 0.06250000000000003
+    },
+    "FP_per_frame": 5.64,
+    "FN_per_frame": 0.04,
+    "frames": 100
+  }
+}

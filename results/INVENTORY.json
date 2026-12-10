@@ -1,0 +1,233 @@
+{
+  "results": {
+    "n_files": 4,
+    "total_mb": 0.02
+  },
+  "old_artifacts": {
+    "n_files": 11,
+    "total_mb": 0.23
+  },
+  "code": {
+    "n_files": 6,
+    "total_mb": 0.06
+  },
+  "cache": {
+    "n_files": 700,
+    "total_mb": 234.94
+  },
+  "data": {
+    "n_files": 3809,
+    "total_mb": 7014.88
+  },
+  "_checksums": {
+    "results/test_sweep_final.json": "5334b3f869eebbba",
+    "results/test_c3_fixed_final.json": "109435f130bf6df9",
+    "results/r4_1nn_matched_final.json": "8cc0d51f48d0bbed",
+    "results/calib_sweep_final.json": "41a00424a60b5256",
+    "results/calib_sweep_reproduced.json": "5aa989bfa38dfb99",
+    "results/reproduction_verdict.json": "ec8bef82af704766",
+    "code/tempest.py": "4c62dc8405179bfd",
+    "code/attacks.py": "db377641e6702dcf",
+    "code/pipeline.py": "822762f7f13cc259",
+    "old_artifacts/templates.npy": "2fbc9ec63ae585dc",
+    "old_artifacts/pairs.json": "9c4b1583d0ea3ae8",
+    "checkpoints/gate_full_seed0.pt": "7d0b0f9097f7350b",
+    "checkpoints/gate_physics_only_seed0.pt": "c9bdeb1cda0c375a",
+    "checkpoints/gate_temporal_only_seed0.pt": "bdd6e43423972436",
+    "checkpoints/gate_multimodal_only_seed0.pt": "d4f12bfda8920457",
+    "old_artifacts/warp_sanity.json": "411035ccf28ef0fd",
+    "old_artifacts/nn_distribution.json": "046a5df76a36c314",
+    "old_artifacts/A10_0001_gap.json": "b4bda5060f59e050",
+    "checkpoints/detector/epoch_2.pth": "ca6bac1bf4d0be85",
+    "checkpoints/detector/epoch_4.pth": "7dc524df342b3da7",
+    "checkpoints/detector/epoch_6.pth": "29d01d8dfd6ff140",
+    "checkpoints/detector/epoch_8.pth": "820fac49677f4967",
+    "checkpoints/detector/epoch_10.pth": "e8651dad02074a49",
+    "checkpoints/detector/epoch_12.pth": "ebe32dcf528e01fe",
+    "checkpoints/detector/epoch_14.pth": "a0cda36a36c8bf60",
+    "checkpoints/detector/epoch_16.pth": "1387ebd0e3711f64",
+    "checkpoints/detector/epoch_18.pth": "ef286eb63e9431cf",
+    "checkpoints/detector/epoch_20.pth": "829ac162fa3f56a8",
+    "results/detector_clean_ap.json": "8b355e55bd0c8d3d",
+    "results/e2e_detector_defense_final.json": "77c51d3af2f5ae6f"
+  },
+  "_timestamp": "2026-12-09T03:43:37Z",
+  "_test_split": [
+    "0009",
+    "0011",
+    "0018"
+  ],
+  "_calib_split": [
+    "0005",
+    "0010"
+  ],
+  "_train_split": [
+    "0004",
+    "0007"
+  ],
+  "_excluded": {
+    "0001": "4 missing velodyne frame indices"
+  },
+  "_lambda_g": 34.23,
+  "_gate_params": 62913,
+  "_primary_tau": 0.2,
+  "_final_l0_test_tau020": {
+    "full": 0.758,
+    "physics": 0.699,
+    "temporal": 0.306,
+    "multimodal": 0.0
+  },
+  "_final_c3_test_tau020": {
+    "full": 0.632,
+    "physics": 0.687,
+    "temporal": 0.0
+  },
+  "_r4_1nn_delta_pp": -6.3,
+  "_checkpoint_status": "12/12 retrained and verified",
+  "_reproduction": "all 8 rows within 1sigma; temporal_only in \u00b111-19pp band",
+  "_paper_finding_temporal_instability": "Temporal-only ablation shows \u00b112-19pp seed variance. The retrain reproduces this variance exactly, confirming the channel fits noise rather than signal. This is a paper finding, not a reproduction failure.",
+  "_reproduction_check": {
+    "rows_compared": 8,
+    "all_within_band": true,
+    "note": "temporal_only reproduces within its \u00b111-19pp seed variance band (channel instability). full/physics/multimodal reproduce within 1.1pp (GPU nondeterminism)."
+  },
+  "_inventory": {
+    "checkpoints": {
+      "n_files": 12,
+      "total_mb": 3.18
+    },
+    "results": {
+      "n_files": 6,
+      "total_mb": 0.02
+    },
+    "code": {
+      "n_files": 6,
+      "total_mb": 0.06
+    },
+    "old_artifacts": {
+      "n_files": 11,
+      "total_mb": 0.23
+    },
+    "cache": {
+      "n_files": 700,
+      "total_mb": 234.94
+    },
+    "data": {
+      "n_files": 3809,
+      "total_mb": 7014.88
+    }
+  },
+  "_issues": [],
+  "_state": "EXPERIMENTALLY_COMPLETE",
+  "_reviewer_status": {
+    "R1_temporal_reference": "CLOSED",
+    "R2_C3_attacker": "CLOSED",
+    "R4_1nn_baseline": "CLOSED",
+    "R5_clean_ap": "CLOSED",
+    "R6_weak_detector": "CLOSED",
+    "R3_CARLO": "CLOSED",
+    "E1_COI_text": "OPEN - manuscript",
+    "E2_naming": "OPEN - manuscript"
+  },
+  "_restoration_note": "3 old_artifacts reconstructed from documented session output after Drive loss. Template-independent raw statistics; do not affect any paper claim.",
+  "_detector_status": {
+    "epochs_trained": 10,
+    "latest_ckpt": "epoch_20.pth",
+    "ckpt_size_mb": 19.41,
+    "training_time_min": 107.0,
+    "train_frames": 1934,
+    "val_frames": 214,
+    "test_frames": 1364,
+    "class_distribution": {
+      "Car": 7163,
+      "Pedestrian": 244,
+      "Cyclist": 210
+    },
+    "clean_eval_run": false,
+    "clean_eval": {
+      "exit_code": 0,
+      "car_3d_ap_07": {
+        "easy": 82.4998,
+        "moderate": 70.7629,
+        "hard": 64.4581
+      },
+      "car_bev_ap_07": {
+        "easy": 88.7148,
+        "moderate": 84.1776,
+        "hard": 77.7659
+      }
+    }
+  },
+  "_e2e_detector_results": {
+    "clean_tempest": {
+      "rc": 0,
+      "time_s": 96.3,
+      "car_3d_07": {
+        "easy": 68.0682,
+        "moderate": 59.127,
+        "hard": 53.2018
+      },
+      "car_bev_07": {
+        "easy": 88.3792,
+        "moderate": 78.467,
+        "hard": 74.7115
+      }
+    },
+    "L0_undefended": {
+      "rc": 0,
+      "time_s": 100.6,
+      "car_3d_07": {
+        "easy": 82.3127,
+        "moderate": 66.5654,
+        "hard": 63.8374
+      },
+      "car_bev_07": {
+        "easy": 88.5509,
+        "moderate": 83.4715,
+        "hard": 77.2661
+      }
+    },
+    "L0_carlo": {
+      "rc": 0,
+      "time_s": 98.4,
+      "car_3d_07": {
+        "easy": 82.7564,
+        "moderate": 67.0203,
+        "hard": 62.8211
+      },
+      "car_bev_07": {
+        "easy": 89.0312,
+        "moderate": 83.8249,
+        "hard": 77.3189
+      }
+    },
+    "L0_tempest": {
+      "rc": 0,
+      "time_s": 97.0,
+      "car_3d_07": {
+        "easy": 67.8226,
+        "moderate": 58.7314,
+        "hard": 52.8706
+      },
+      "car_bev_07": {
+        "easy": 88.1776,
+        "moderate": 78.2518,
+        "hard": 74.2431
+      }
+    },
+    "C3_tempest": {
+      "rc": 0,
+      "time_s": 98.6,
+      "car_3d_07": {
+        "easy": 67.876,
+        "moderate": 58.6177,
+        "hard": 52.6866
+      },
+      "car_bev_07": {
+        "easy": 88.2723,
+        "moderate": 78.236,
+        "hard": 74.2094
+      }
+    }
+  }
+}

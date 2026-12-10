@@ -1,0 +1,45 @@
+{
+  "copied": {
+    "pp_kitti_seed0.pth": "/content/drive/MyDrive/tempest/ckpts/pp_kitti_seed0.pth",
+    "voxelnet_seed0.pth": "/content/drive/MyDrive/tempest/ckpts/voxelnet_seed0.pth"
+  },
+  "checkpoint_param_verify": {
+    "pp_kitti_seed0.pth": {
+      "tensors": 78,
+      "total_elems": 2636022,
+      "buffer_elems": 3467,
+      "learnable": 2632555,
+      "paper_params": 2632555,
+      "diff_total_vs_paper": 3467,
+      "diff_learnable_vs_paper": 0,
+      "matches_learnable": true,
+      "matches_total": false,
+      "sha256": "9aea6ea67c11a9a68f82ad5d69d6e9ff20df335874ed07716120f44b0b42fb8d"
+    },
+    "voxelnet_seed0.pth": {
+      "tensors": 82,
+      "total_elems": 2801879,
+      "buffer_elems": 3532,
+      "learnable": 2798347,
+      "paper_params": 2798347,
+      "diff_total_vs_paper": 3532,
+      "diff_learnable_vs_paper": 0,
+      "matches_learnable": true,
+      "matches_total": false,
+      "sha256": "860b80329a779005899fa7ce08121c9cd706e53a4ce09bdeecbfe1bec65eb1ef"
+    }
+  },
+  "c3_audit": {
+    "car_ap_full_gate": {
+      "expected": 0.4274,
+      "got": 0.4274120841865951,
+      "ok": true
+    },
+    "car_ap_no_defense": {
+      "expected": 0.428,
+      "got": 0.42804560210104653,
+      "ok": true
+    }
+  },
+  "c3_path": "/content/drive/MyDrive/tempest/results/fullval_C3.json"
+}
