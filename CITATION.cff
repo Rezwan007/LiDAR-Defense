@@ -1,6 +1,36 @@
 cff-version: 1.2.0
-message: "If you use this code or these results, please cite the associated paper."
+message: "If you use this software or dataset artifacts, please cite the associated manuscript."
 title: "Signal Attribution in Multi-Channel LiDAR Spoofing Defense: Temporal Dominance and a Collapse Boundary"
-version: "1.0.0"
-date-released: "2026-10-27"
-type: "research_work"
+version: 1.0.0
+date-released: 2026-12-10
+authors:
+  - family-names: "Rezwan"
+    given-names: "Hasan E."
+    orcid: "[https://orcid.org/0009-0002-1926-8069](https://orcid.org/0009-0002-1926-8069)"
+  - family-names: "Kong"
+    given-names: "Weiqiang"
+    orcid: "[https://orcid.org/0000-0003-4338-5927](https://orcid.org/0000-0003-4338-5927)"
+  - family-names: "Watanabe"
+    given-names: "Masahiko"
+    orcid: "[https://orcid.org/0009-0009-9584-8031](https://orcid.org/0009-0009-9584-8031)"
+  - family-names: "Sakamoto"
+    given-names: "Shin"
+  - family-names: "Khalid"
+    given-names: "Muhammad"
+    orcid: "[https://orcid.org/0009-0009-0416-4129](https://orcid.org/0009-0009-0416-4129)"
+  - family-names: "Farhat Ullah"
+    given-names: "Muhammad"
+    orcid: "[https://orcid.org/0009-0004-4810-7883](https://orcid.org/0009-0004-4810-7883)"
+license: "MIT AND CC-BY-4.0"
+repository-code: "[https://github.com/rezwan-autosec/TEMPEST-LiDAR-Defense](https://github.com/rezwan-autosec/TEMPEST-LiDAR-Defense)"
+keywords:
+  - "LiDAR spoofing"
+  - "adversarial defense"
+  - "autonomous driving"
+  - "temporal consistency"
+  - "sensor physics"
+preferred-citation:
+  type: article
+  title: "Signal Attribution in Multi-Channel LiDAR Spoofing Defense: Temporal Dominance and a Collapse Boundary"
+  year: 2026
+  journal: "Journal of Systems Architecture"
