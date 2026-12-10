@@ -38,11 +38,3 @@ This repository provides the code, multi-seed checkpoints, configuration files, 
     gate = tempest.TempestGate()
     gate.load_state_dict(torch.load("checkpoints/gate_full_seed0.pt", map_location="cpu"))
     gate.eval()
-
-## Citation
-    @article{rezwan2026tempest,
-      title   = {Signal Attribution in Multi-Channel LiDAR Spoofing Defense: Temporal Dominance and a Collapse Boundary},
-      author  = {Rezwan, Hasan E. and Kong, Weiqiang and Watanabe, Masahiko and Sakamoto, Shin and Khalid, Muhammad and Farhat Ullah, Muhammad},
-      journal = {Journal of Systems Architecture},
-      year    = {2026}
-    }
