@@ -29,8 +29,3 @@ keywords:
   - "autonomous driving"
   - "temporal consistency"
   - "sensor physics"
-preferred-citation:
-  type: article
-  title: "Signal Attribution in Multi-Channel LiDAR Spoofing Defense: Temporal Dominance and a Collapse Boundary"
-  year: 2026
-  journal: "Journal of Systems Architecture"
