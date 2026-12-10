@@ -1,0 +1,44 @@
+{
+  "gate": {
+    "parameters": 62913,
+    "physics_dim": 32,
+    "temporal_dim": 32,
+    "multimodal_dim": 32,
+    "fusion_dim": 96,
+    "knn_k": 16,
+    "attention_layers": 2
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 1,
+    "lambda_g": 34.23,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "splits": {
+    "train": [
+      "0004",
+      "0007"
+    ],
+    "calibration": [
+      "0005",
+      "0010"
+    ],
+    "test": [
+      "0009",
+      "0011",
+      "0018"
+    ],
+    "test_frames": 1515
+  },
+  "thresholds": {
+    "primary_tau": 0.2,
+    "secondary_tau": 0.3,
+    "neutral_diagnostic_tau": 0.05
+  }
+}
