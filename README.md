@@ -1,4 +1,4 @@
-# TEMPEST: Signal Attribution in Multi-Channel LiDAR Spoofing Defense
+# Signal Attribution in Multi-Channel LiDAR Spoofing Defense
 
 ## Overview
 This repository provides the code, multi-seed checkpoints, configuration files, and verified evaluation JSON logs for **TEMPEST**, a lightweight (`62,913`-parameter) per-point consistency gate combining intra-frame sensor physics (`delta_cal`, `R2`, `R3`), SE(3) ego-motion compensated temporal consistency, and camera-projection agreement.
