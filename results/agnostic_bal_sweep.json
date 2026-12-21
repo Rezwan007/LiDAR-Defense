@@ -1,0 +1,140 @@
+{
+  "protocol": "uniform_downsample",
+  "train_seq": "0004",
+  "test_seq": "0009",
+  "frames": 200,
+  "lambda_g": 300.0,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "results": {
+    "0.05": {
+      "multimodal_only": {
+        "phantom_removed": [
+          0.0,
+          0.0
+        ],
+        "car_kept": [
+          100.0,
+          0.0
+        ]
+      },
+      "temporal_only": {
+        "phantom_removed": [
+          15.9,
+          11.3
+        ],
+        "car_kept": [
+          97.6,
+          1.7
+        ]
+      },
+      "full_gate": {
+        "phantom_removed": [
+          44.8,
+          11.4
+        ],
+        "car_kept": [
+          97.9,
+          0.9
+        ]
+      },
+      "physics_only": {
+        "phantom_removed": [
+          60.6,
+          4.2
+        ],
+        "car_kept": [
+          97.7,
+          0.6
+        ]
+      }
+    },
+    "0.20": {
+      "multimodal_only": {
+        "phantom_removed": [
+          19.5,
+          27.6
+        ],
+        "car_kept": [
+          94.6,
+          7.7
+        ]
+      },
+      "temporal_only": {
+        "phantom_removed": [
+          54.6,
+          7.4
+        ],
+        "car_kept": [
+          80.6,
+          5.1
+        ]
+      },
+      "full_gate": {
+        "phantom_removed": [
+          72.9,
+          2.0
+        ],
+        "car_kept": [
+          92.9,
+          0.7
+        ]
+      },
+      "physics_only": {
+        "phantom_removed": [
+          76.7,
+          2.6
+        ],
+        "car_kept": [
+          91.3,
+          1.5
+        ]
+      }
+    },
+    "0.30": {
+      "multimodal_only": {
+        "phantom_removed": [
+          91.4,
+          3.5
+        ],
+        "car_kept": [
+          57.9,
+          4.1
+        ]
+      },
+      "temporal_only": {
+        "phantom_removed": [
+          64.9,
+          5.3
+        ],
+        "car_kept": [
+          70.2,
+          4.9
+        ]
+      },
+      "full_gate": {
+        "phantom_removed": [
+          79.6,
+          2.1
+        ],
+        "car_kept": [
+          89.4,
+          1.0
+        ]
+      },
+      "physics_only": {
+        "phantom_removed": [
+          82.0,
+          2.6
+        ],
+        "car_kept": [
+          86.4,
+          2.3
+        ]
+      }
+    }
+  }
+}

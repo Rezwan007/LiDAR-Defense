@@ -1,0 +1,31 @@
+{
+  "protocol": "paired_100_frame_real_sequence_diagnostic",
+  "sampling_audit": {
+    "method": "downsample_keep_phantom_vs_uniform_downsample",
+    "r2_auc_leaky": 0.946,
+    "r2_auc_agnostic": 0.728,
+    "delta_auc": 0.218,
+    "full_gate_l0_tau_0_20_leaky_pct": [
+      75.6,
+      2.9
+    ],
+    "full_gate_l0_tau_0_20_agnostic_pct": [
+      39.0,
+      3.2
+    ],
+    "physics_only_l0_tau_0_20_leaky_pct": [
+      69.4,
+      3.6
+    ],
+    "physics_only_l0_tau_0_20_agnostic_pct": [
+      25.8,
+      4.4
+    ]
+  },
+  "l1_invariance": {
+    "full_gate_leaky_delta_pp": 0.4,
+    "full_gate_agnostic_delta_pp": 2.0,
+    "delta_cal_auc_vs_bg": 0.567,
+    "delta_cal_auc_vs_car": 0.616
+  }
+}
