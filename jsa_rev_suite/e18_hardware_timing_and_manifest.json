@@ -1,0 +1,37 @@
+{
+  "experiment": "E18",
+  "timestamp": "2026-12-24T02:31:33Z",
+  "cuda_available": true,
+  "device_name": "Tesla T4",
+  "vram_gb": 14.56,
+  "artifacts": {
+    "e14_uniform_1515_multiseed.json": {
+      "exists": true,
+      "size_bytes": 15315
+    },
+    "e15_physics_ablation_and_realistic_attacks.json": {
+      "exists": true,
+      "size_bytes": 8565
+    },
+    "e16_detector_ap_multiseed_controls.json": {
+      "exists": true,
+      "size_bytes": 9269
+    },
+    "e17_causal_c3_and_class_safety.json": {
+      "exists": true,
+      "size_bytes": 1365
+    },
+    "e11_e2e_od_multiseed_agnostic.json": {
+      "exists": true,
+      "size_bytes": 560
+    },
+    "e3_agnostic_0009.json": {
+      "exists": true,
+      "size_bytes": 5717
+    },
+    "new_results/agnostic_bal_sweep.json": {
+      "exists": true,
+      "size_bytes": 4216
+    }
+  }
+}

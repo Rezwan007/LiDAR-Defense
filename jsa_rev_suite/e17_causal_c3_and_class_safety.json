@@ -1,0 +1,45 @@
+{
+  "experiment": "E17",
+  "protocol": "causal_persistent_proxy_and_safety_key_audit",
+  "tau": 0.2,
+  "n_items": 400,
+  "cache_keys": [
+    "bg",
+    "bg_mask",
+    "car",
+    "car_mask",
+    "mm",
+    "ph",
+    "ph_mask",
+    "phys",
+    "temp",
+    "xyz"
+  ],
+  "pedestrian_masks_present": false,
+  "cyclist_masks_present": false,
+  "oracle_c3_note": "Retroactive buffer-edit C3 remains an oracle stress test; separate causal rollout requires raw pose/velodyne history.",
+  "elapsed_sec": 402.1,
+  "per_seed": {
+    "0": {
+      "mean_abs_branch_diff": 0.3298896585404873,
+      "ph_removed_full": 0.7660214422125978,
+      "ph_removed_physics_only": 0.46855734000163957,
+      "ph_removed_causal_temp_zeroed": 0.6272695606303048,
+      "car_kept_causal_temp_zeroed": 0.952888622278461
+    },
+    "1": {
+      "mean_abs_branch_diff": 0.25339420441538096,
+      "ph_removed_full": 0.7094779399875643,
+      "ph_removed_physics_only": 0.5594485741658574,
+      "ph_removed_causal_temp_zeroed": 0.5103820190524939,
+      "car_kept_causal_temp_zeroed": 0.9649494079410557
+    },
+    "2": {
+      "mean_abs_branch_diff": 0.35418010331690314,
+      "ph_removed_full": 0.7443118836341596,
+      "ph_removed_physics_only": 0.21272106736229796,
+      "ph_removed_causal_temp_zeroed": 0.5594964722103501,
+      "car_kept_causal_temp_zeroed": 0.9743881579278156
+    }
+  }
+}
